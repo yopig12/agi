@@ -5,13 +5,25 @@
     <link>https://yopig12.github.io/agi/</link>
     <description>청년 지원금, 정부·지자체 혜택, 생활비 절약 정보를 매일 아침 쉽고 빠르게 정리하는 블로그입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:45:00 +0900</lastBuildDate>
     <atom:link href="https://yopig12.github.io/agi/feed.xml" rel="self" type="application/rss+xml" title="머니로그"/>
     <image>
       <url>https://yopig12.github.io/agi/favicon.svg</url>
       <title>머니로그</title>
       <link>https://yopig12.github.io/agi/</link>
     </image>
+    <item>
+      <title>2026년 귀속 연말정산 사회초년생·청년 필수 체크｜월세 세액공제·중소기업 소득세 감면·연금저축·IRP 총정리</title>
+      <link>https://yopig12.github.io/agi/posts/2026-12-22-year-end-tax-guide.html</link>
+      <guid isPermaLink="true">https://yopig12.github.io/agi/posts/2026-12-22-year-end-tax-guide.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:45:00 +0900</pubDate>
+      <description>2026년 귀속 연말정산에서 사회초년생·청년이 놓치기 쉬운 월세 세액공제(17%·15%, 연 1,000만원 한도), 중소기업 취업자 소득세 감면(5년 90%, 연 200만원), 연금저축·IRP 세액공제(연 900만원 한도)의 대상·공제율·제출서류·일정을 국세청 자료로 정리했습니다.</description>
+      <category>연말정산</category>
+      <category>월세세액공제</category>
+      <category>중소기업소득세감면</category>
+      <category>연금저축</category>
+      <category>IRP</category>
+    </item>
     <item>
       <title>K-패스(모두의카드) 교통비 환급 총정리｜2026년 12월 환급률·기준금액·신청 방법</title>
       <link>https://yopig12.github.io/agi/posts/2026-12-21-k-pass-guide.html</link>

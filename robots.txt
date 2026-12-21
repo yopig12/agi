@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yopig12.github.io/Agi/sitemap.xml
+Sitemap: https://yopig12.github.io/agi/sitemap.xml
